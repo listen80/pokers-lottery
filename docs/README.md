@@ -121,7 +121,7 @@ npm run build
 
 1. 两套前端都要在 WebSocket 连接 `open` 后才挂载 Vue，缺少后端服务时页面不会渲染；
 2. 生产打包资源走内部 CDN / MinIO，仓库内不包含可直接托管的静态产物；
-3. 因此不能直接用 GitHub Pages 运行抽奖应用。仓库内 `docs/index.html` 为静态介绍页（项目结构 / 技术栈 / 本地启动说明），对应的 Pages 预览地址：`https://listen80.github.io/pokers-lottery/`。
+3. 因此不能直接用 GitHub Pages 运行抽奖应用。本仓库以 README.md 作为 Pages 落地介绍页（项目结构 / 技术栈 / 本地启动说明），对应的 Pages 预览地址：`https://listen80.github.io/pokers-lottery/`。
 
 如需本地演示，必须按「本地启动」同时运行 WebSocket 服务与前端 dev server。
 
